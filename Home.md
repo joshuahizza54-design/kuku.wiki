@@ -1,0 +1,1 @@
+Welcome to the kuku wiki! here we explains the projects and problems and solved for people so that they can archieve so now let build our future from today we can make it and we have capability to our project
